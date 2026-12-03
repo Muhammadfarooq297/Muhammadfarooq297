@@ -1,11 +1,11 @@
 ## Hi, I'm Muhammad Farooq 👋
 
-**AI researcher and engineer working on RL environments, eval harnesses and coding agents.**
+**AI researcher and engineer working on agent harnesses, RL environments, evals and coding agents.**
 My focus is agent reliability: building the environments and evals that show where agents break, and why.
 
 ### What I work on
 
-- **Coding agents.** At [icōd.ai](https://icod.ai) I build a provider-agnostic AI coding agent that ships as a CLI, a VS Code extension and a SaaS app.
+- **Agent harnesses.** I've built multiple agent harness scaffolds, including provider-agnostic ones, for coding agents that ship as a CLI, a VS Code extension and a SaaS app.
 - **RL environments and evals.** I design environments and eval harnesses for software-engineering and long-horizon tasks, and analyze why models fail on them.
 - **Agentic systems in production.** At Phebsoft I led Complimate AI, an agentic compliance platform that generates privacy policies and T&Cs across 10+ jurisdictions (GDPR, CCPA). I fine-tuned Mistral and LLaMA with LoRA/QLoRA, and benchmarked OpenAI, Claude, Groq, Fireworks and open models on quality, latency and cost.
 - **Computer vision.** YOLO, RT-DETR, segmentation (SegFormer, U-Net, Mask R-CNN), vision-language models, and ONNX/TensorRT optimization.
