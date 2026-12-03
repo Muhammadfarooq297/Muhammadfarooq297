@@ -1,4 +1,4 @@
-## Hi, I'm Muhammad Farooq 👋
+## Muhammad Farooq
 
 **AI researcher and engineer working on agent harnesses, RL environments, evals and coding agents.**
 My focus is agent reliability: building the environments and evals that show where agents break, and why.
@@ -14,16 +14,14 @@ My focus is agent reliability: building the environments and evals that show whe
 
 Python · PyTorch · Hugging Face · LangChain · FastAPI · FAISS · ChromaDB · Docker · Kubernetes · AWS · Azure
 
-### Public projects
+### Selected public projects
 
-Most of my recent work is in private repos. Earlier public projects:
+Most of my recent work is in private repos. A few earlier public ones:
 
-- [RAG Q&A with chat history](https://github.com/Muhammadfarooq297/RAG-Q-A-Conversation-With-Chat-History): conversational RAG over documents
-- [LlamaIndex projects](https://github.com/Muhammadfarooq297/Llamindex-Projects-main): retrieval and indexing experiments with LlamaIndex
-- [Search engine](https://github.com/Muhammadfarooq297/Search-Engine)
-- [Text summarization](https://github.com/Muhammadfarooq297/Text-Summarization-NLP-Project-main): end-to-end NLP pipeline
-- [Chicken disease classification](https://github.com/Muhammadfarooq297/Chicken-Disease-Classification-Project): transfer learning (VGG16) with a Flask app, deployed on AWS and Azure
-- [Audio classification (UrbanSound8K)](https://github.com/Muhammadfarooq297/Audio-Classification-UrbanSound8k)
+- [Search engine with tools and agents](https://github.com/Muhammadfarooq297/Search-Engine): a LangChain agent that routes queries to arXiv, Wikipedia and document tools, running Llama 3 on Groq
+- [Conversational RAG over PDFs](https://github.com/Muhammadfarooq297/RAG-Q-A-Conversation-With-Chat-History): history-aware retrieval with LangChain, ChromaDB and Hugging Face embeddings
+- [Chicken coccidiosis classification](https://github.com/Muhammadfarooq297/Chicken-Disease-Classification-Project): VGG16 transfer learning in a modular pipeline with DVC and a Flask app
+- [Urban sound classification](https://github.com/Muhammadfarooq297/Audio-Classification-UrbanSound8k): MFCC features and a neural network on UrbanSound8K, 85% accuracy
 
 ### Contact
 
